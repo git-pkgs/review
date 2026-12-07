@@ -3,7 +3,7 @@ module github.com/git-pkgs/review
 go 1.27
 
 require (
-	github.com/git-pkgs/manifests v0.14.0
+	github.com/git-pkgs/manifests v0.15.0
 	github.com/git-pkgs/outline v0.2.5
 	github.com/git-pkgs/roles v0.1.4
 	github.com/spf13/cobra v1.10.2
@@ -15,8 +15,8 @@ require (
 	github.com/bmatcuk/doublestar/v4 v4.10.4 // indirect
 	github.com/git-pkgs/gitignore v1.3.0 // indirect
 	github.com/git-pkgs/magic v0.6.0 // indirect
-	github.com/git-pkgs/pom v0.1.8 // indirect
-	github.com/git-pkgs/purl v0.1.24 // indirect
+	github.com/git-pkgs/pom v0.1.9 // indirect
+	github.com/git-pkgs/purl v0.2.1 // indirect
 	github.com/git-pkgs/vers v0.7.2 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/odvcencio/gotreesitter v0.57.0 // indirect
